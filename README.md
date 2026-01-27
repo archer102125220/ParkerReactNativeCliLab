@@ -2,6 +2,8 @@
 
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
+[**繁體中文版本**](README.zh-tw.md)
+
 # Getting Started
 
 > **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
@@ -85,3 +87,17 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+## AI Rules & Configuration
+
+This project includes AI coding rules adapted from `pos-switch-ai-agent` (CLI version).
+
+### ⚠️ Known Issues / Missing Configuration
+
+- **i18n (Internationalization)**:
+  - **Status**: AI rules for i18n have **NOT** yet been added.
+  - Please configure i18n manually (e.g., `react-i18next`) or provide instructions before asking AI to translate.
+
+- **Navigation**:
+  - **Status**: Rules for navigation (e.g., `react-navigation` or `wix/react-native-navigation`) have **NOT** been added.
+  - This is a bare CLI project. If you install a navigation library, please update the AI rules to reflect the chosen library's best practices.
