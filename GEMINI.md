@@ -24,12 +24,24 @@ You MUST:
 - Use **inline type imports**: `import { useState, type ReactNode } from 'react'`
 
 ### Runtime Data Validation (Strict)
-- **String**: Use `if (str !== '')` instead of `if (str)`
-- **Number**: Use `typeof num === 'number'` or `Number.isFinite(num)` instead of `if (num)`
-- **Object**: Use `typeof obj === 'object' && obj !== null` instead of `if (obj)`
-- **Class**: Use `if (obj instanceof MyClass)` for specific instances
-- **Array**: Use `Array.isArray(arr) && arr.length > 0` instead of `if (arr)`
-- **Equality**: ALWAYS use `===` and `!==`
+To ensure robustness, always use strict type checks based on the variable's initialization state.
+
+- **String Validation**
+  - **Do NOT** use: `if (str)` or `if (!str)`
+  - **MUST use**: `if (str !== '')` (Check against initialized empty string)
+- **Number Validation**
+  - **Do NOT** use: `if (num)`
+  - **MUST use**: `if (typeof num === 'number')` or `if (num !== 0)` (if 0 is invalid) or `if (Number.isFinite(num))`
+- **Object Validation**
+  - **Do NOT** use: `if (obj)`
+  - **MUST use**: `if (typeof obj === 'object' && obj !== null)`
+  - **Strict Class Check**: `if (obj instanceof MyClass)` (when validating specific class instances)
+- **Array Validation**
+  - **Do NOT** use: `if (arr)`
+  - **MUST use**: `if (Array.isArray(arr) && arr.length > 0)`
+- **Strict Equality**
+  - **ALWAYS** use `===` and `!==`.
+  - **NEVER** use `==` or `!=`.
 
 ### React Native & CLI Styling
 - **StyleSheet**: Always use `StyleSheet.create({})` for defining styles.

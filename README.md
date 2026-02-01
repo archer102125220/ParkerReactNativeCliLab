@@ -88,9 +88,24 @@ To learn more about React Native, take a look at the following resources:
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
 
-## AI Rules & Configuration
+## 🤝 Development & AI Rules
 
-This project includes AI coding rules adapted from `pos-switch-ai-agent` (CLI version).
+We operate with strict coding standards for both humans and AI agents.
+
+### 📜 For Human Developers
+Please read the [**CONTRIBUTING.md**](.github/CONTRIBUTING.md) guide before writing any code.
+
+### 🤖 AI Model Configuration
+We maintain specific configuration files for different AI models to ensure consistent output.
+
+| Model / Tool | Configuration File | Description |
+| :--- | :--- | :--- |
+| **🧑‍💻 Human** | [`.github/...`](.github/CONTRIBUTING.md) | **Human Developer** guidelines. |
+| **🤖 Claude** | [`CLAUDE.md`](CLAUDE.md) | Single source of truth for **Anthropic Claude**. |
+| **🤖 Gemini** | [`GEMINI.md`](GEMINI.md) | Single source of truth for **Google Gemini**. |
+| **🤖 Cursor** | [`.cursor/rules/`](.cursor/rules/) | Detailed rules for **Cursor AI Editor**. |
+| **🤖 Copilot** | [`.github/...`](.github/copilot-instructions.md) | Instructions for **GitHub Copilot**. |
+| **🤖 Agents** | [`.agent/rules/`](.agent/rules/) | Decomposed rules for autonomous agents. |
 
 ### ⚠️ Known Issues / Missing Configuration
 

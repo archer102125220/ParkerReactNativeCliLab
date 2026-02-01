@@ -88,13 +88,28 @@ pnpm ios
 - [Blog](https://reactnative.dev/blog) - 閱讀最新的官方 React Native **部落格** 文章。
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - React Native 的開源 GitHub **儲存庫**。
 
-## AI 規則與設定
+## 🤝 開發與 AI 規則
 
-本專案包含從 `pos-switch-ai-agent` 改編的 AI 編碼規則 (CLI 版本)。
+我們對人類開發者和 AI 代理都制定了嚴格的編碼標準。
+
+### 📜 給人類開發者 (Human Developers)
+在撰寫任何程式碼之前，請先閱讀 [**CONTRIBUTING.md**](.github/CONTRIBUTING.zh-tw.md) 指南。
+
+### 🤖 AI 模型設定 (AI Model Configuration)
+我們為不同的 AI 模型維護特定的設定檔，以確保輸出的一致性。
+
+| 模型 / 工具 | 設定檔案 | 說明 |
+| :--- | :--- | :--- |
+| **🧑‍💻 人類** | [`.github/...`](.github/CONTRIBUTING.zh-tw.md) | **人類開發者** 指南 (繁體中文)。 |
+| **🤖 Claude** | [`CLAUDE.md`](CLAUDE.md) | **Anthropic Claude** 的主要規則來源。 |
+| **🤖 Gemini** | [`GEMINI.md`](GEMINI.md) | **Google Gemini** 的主要規則來源。 |
+| **🤖 Cursor** | [`.cursor/rules/`](.cursor/rules/) | **Cursor AI 編輯器** 的詳細規則。 |
+| **🤖 Copilot** | [`.github/...`](.github/copilot-instructions.md) | **GitHub Copilot** 的使用說明。 |
+| **🤖 Agents** | [`.agent/rules/`](.agent/rules/) | 自動化代理的拆分規則。 |
 
 ### ⚠️ 已知問題 / 缺少設定
 
-- **i18n (國際化)**：
+- **i18n (國際化)**:
   - **狀態**：尚未新增 i18n 相關的 AI 規則。
   - 請手動設定 i18n（例如 `react-i18next`）或在要求 AI 翻譯之前提供說明。
 
