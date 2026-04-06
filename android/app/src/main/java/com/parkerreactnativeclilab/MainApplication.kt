@@ -16,6 +16,8 @@ class MainApplication : Application(), ReactApplication {
         PackageList(this).packages.apply {
           // Packages that cannot be autolinked yet can be added manually here, for example:
           // add(MyReactNativePackage())
+          // ↓ 手動加入我們自訂的 NativeAlertPackage
+          add(NativeAlertPackage())
         },
     )
   }
