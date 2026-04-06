@@ -37,9 +37,10 @@ class NativeAlertModule(
    */
   @ReactMethod
   fun showAlert(title: String, message: String, promise: Promise) {
+    val activity = reactContext.currentActivity ?: getCurrentActivity()
+
     // AlertDialog 需要在主執行緒 (Main Thread) 上建立與顯示
     Handler(Looper.getMainLooper()).post {
-      val activity = currentActivity
 
       if (activity === null || activity.isFinishing) {
         promise.reject("NO_ACTIVITY", "目前沒有可用的 Activity 來顯示彈窗")
